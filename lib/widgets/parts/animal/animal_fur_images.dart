@@ -203,11 +203,14 @@ class WidgetAnimalFurImagesState extends State<WidgetAnimalFurImages> {
       height: 320,
       alignment: Alignment.center,
       child: Stack(
-        fit: StackFit.expand,
-        alignment: Alignment.topRight,
         children: [
           _buildImageView(),
-          if (_selectedFurImages.isNotEmpty && _selectedFur.hasBoth) _buildGenderButton(),
+          if (_selectedFurImages.isNotEmpty && _selectedFur.hasBoth)
+            Positioned(
+              right: 0,
+              bottom: 0,
+              child: _buildGenderButton(),
+            ),
         ],
       ),
     );

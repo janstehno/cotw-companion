@@ -2140,7 +2140,7 @@
         "FEMALE": true,
         "FUR_ID": 7,
         "MALE": true,
-        "PERCENT": 37.35,
+        "PERCENT": 37.30746948478734,
         "RARITY": 0
     },
     {
@@ -2148,7 +2148,7 @@
         "FEMALE": true,
         "FUR_ID": 6,
         "MALE": true,
-        "PERCENT": 37.35,
+        "PERCENT": 37.30746948478734,
         "RARITY": 0
     },
     {
@@ -2156,7 +2156,7 @@
         "FEMALE": true,
         "FUR_ID": 5,
         "MALE": true,
-        "PERCENT": 25.0,
+        "PERCENT": 24.971532453003576,
         "RARITY": 0
     },
     {
@@ -2164,7 +2164,7 @@
         "FEMALE": true,
         "FUR_ID": 3,
         "MALE": true,
-        "PERCENT": 0.2,
+        "PERCENT": 0.19977225962402861,
         "RARITY": 2
     },
     {
@@ -2172,7 +2172,31 @@
         "FEMALE": true,
         "FUR_ID": 1,
         "MALE": true,
-        "PERCENT": 0.1,
+        "PERCENT": 0.09988612981201431,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 38,
+        "FEMALE": true,
+        "FUR_ID": 91,
+        "MALE": true,
+        "PERCENT": 0.03795672932856543,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 38,
+        "FEMALE": true,
+        "FUR_ID": 16,
+        "MALE": true,
+        "PERCENT": 0.03795672932856543,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 38,
+        "FEMALE": true,
+        "FUR_ID": 2,
+        "MALE": true,
+        "PERCENT": 0.03795672932856543,
         "RARITY": 2
     },
     {
@@ -2324,7 +2348,7 @@
         "FEMALE": true,
         "FUR_ID": 50,
         "MALE": true,
-        "PERCENT": 33.23278968582334,
+        "PERCENT": 33.10025788955946,
         "RARITY": 0
     },
     {
@@ -2332,7 +2356,7 @@
         "FEMALE": true,
         "FUR_ID": 21,
         "MALE": true,
-        "PERCENT": 33.23278968582334,
+        "PERCENT": 33.10025788955946,
         "RARITY": 0
     },
     {
@@ -2340,7 +2364,7 @@
         "FEMALE": true,
         "FUR_ID": 6,
         "MALE": true,
-        "PERCENT": 33.23278968582334,
+        "PERCENT": 33.10025788955946,
         "RARITY": 0
     },
     {
@@ -2348,7 +2372,23 @@
         "FEMALE": true,
         "FUR_ID": 3,
         "MALE": true,
-        "PERCENT": 0.20019752822785147,
+        "PERCENT": 0.39879828782601756,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 41,
+        "FEMALE": true,
+        "FUR_ID": 91,
+        "MALE": true,
+        "PERCENT": 0.09969957195650439,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 41,
+        "FEMALE": true,
+        "FUR_ID": 16,
+        "MALE": true,
+        "PERCENT": 0.09969957195650439,
         "RARITY": 2
     },
     {
@@ -2356,7 +2396,7 @@
         "FEMALE": true,
         "FUR_ID": 2,
         "MALE": true,
-        "PERCENT": 0.05071670715105571,
+        "PERCENT": 0.05051444979129557,
         "RARITY": 2
     },
     {
@@ -2364,7 +2404,7 @@
         "FEMALE": true,
         "FUR_ID": 1,
         "MALE": true,
-        "PERCENT": 0.05071670715105571,
+        "PERCENT": 0.05051444979129557,
         "RARITY": 2
     },
     {
@@ -3060,7 +3100,7 @@
         "FEMALE": true,
         "FUR_ID": 14,
         "MALE": true,
-        "PERCENT": 0.49682539682539684,
+        "PERCENT": 0.4968253968253967,
         "RARITY": 2
     },
     {
@@ -3068,7 +3108,7 @@
         "FEMALE": false,
         "FUR_ID": 47,
         "MALE": true,
-        "PERCENT": 25.0,
+        "PERCENT": 24.999999999999996,
         "RARITY": 0
     },
     {
@@ -3076,7 +3116,7 @@
         "FEMALE": false,
         "FUR_ID": 20,
         "MALE": true,
-        "PERCENT": 24.9,
+        "PERCENT": 24.899999999999995,
         "RARITY": 0
     },
     {
@@ -3084,7 +3124,7 @@
         "FEMALE": false,
         "FUR_ID": 9,
         "MALE": true,
-        "PERCENT": 24.9,
+        "PERCENT": 24.899999999999995,
         "RARITY": 0
     },
     {
@@ -3092,7 +3132,7 @@
         "FEMALE": false,
         "FUR_ID": 24,
         "MALE": true,
-        "PERCENT": 12.45,
+        "PERCENT": 12.449999999999998,
         "RARITY": 1
     },
     {
@@ -3100,7 +3140,7 @@
         "FEMALE": false,
         "FUR_ID": 23,
         "MALE": true,
-        "PERCENT": 12.45,
+        "PERCENT": 12.449999999999998,
         "RARITY": 1
     },
     {
@@ -3116,7 +3156,7 @@
         "FEMALE": true,
         "FUR_ID": 47,
         "MALE": false,
-        "PERCENT": 99.20634920634922,
+        "PERCENT": 99.2063492063492,
         "RARITY": 0
     },
     {
@@ -3172,7 +3212,7 @@
         "FEMALE": true,
         "FUR_ID": 4,
         "MALE": true,
-        "PERCENT": 12.140131961642606,
+        "PERCENT": 12.14013196164261,
         "RARITY": 1
     },
     {
@@ -6997,6 +7037,310 @@
         "FUR_ID": 1,
         "MALE": true,
         "PERCENT": 0.05,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 126,
+        "FEMALE": true,
+        "FUR_ID": 24,
+        "MALE": true,
+        "PERCENT": 24.9,
+        "RARITY": 0
+    },
+    {
+        "ANIMAL_ID": 126,
+        "FEMALE": true,
+        "FUR_ID": 20,
+        "MALE": true,
+        "PERCENT": 24.9,
+        "RARITY": 0
+    },
+    {
+        "ANIMAL_ID": 126,
+        "FEMALE": true,
+        "FUR_ID": 6,
+        "MALE": true,
+        "PERCENT": 24.9,
+        "RARITY": 0
+    },
+    {
+        "ANIMAL_ID": 126,
+        "FEMALE": true,
+        "FUR_ID": 124,
+        "MALE": true,
+        "PERCENT": 8.033999999999999,
+        "RARITY": 1
+    },
+    {
+        "ANIMAL_ID": 126,
+        "FEMALE": true,
+        "FUR_ID": 123,
+        "MALE": true,
+        "PERCENT": 8.033999999999999,
+        "RARITY": 1
+    },
+    {
+        "ANIMAL_ID": 126,
+        "FEMALE": true,
+        "FUR_ID": 122,
+        "MALE": true,
+        "PERCENT": 8.033999999999999,
+        "RARITY": 1
+    },
+    {
+        "ANIMAL_ID": 126,
+        "FEMALE": true,
+        "FUR_ID": 121,
+        "MALE": true,
+        "PERCENT": 0.898,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 126,
+        "FEMALE": true,
+        "FUR_ID": 125,
+        "MALE": true,
+        "PERCENT": 0.1,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 126,
+        "FEMALE": true,
+        "FUR_ID": 120,
+        "MALE": true,
+        "PERCENT": 0.1,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 126,
+        "FEMALE": true,
+        "FUR_ID": 101,
+        "MALE": true,
+        "PERCENT": 0.05,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 126,
+        "FEMALE": true,
+        "FUR_ID": 1,
+        "MALE": true,
+        "PERCENT": 0.05,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 127,
+        "FEMALE": true,
+        "FUR_ID": 6,
+        "MALE": true,
+        "PERCENT": 37.3,
+        "RARITY": 0
+    },
+    {
+        "ANIMAL_ID": 127,
+        "FEMALE": true,
+        "FUR_ID": 4,
+        "MALE": true,
+        "PERCENT": 37.3,
+        "RARITY": 0
+    },
+    {
+        "ANIMAL_ID": 127,
+        "FEMALE": true,
+        "FUR_ID": 66,
+        "MALE": true,
+        "PERCENT": 25.0,
+        "RARITY": 0
+    },
+    {
+        "ANIMAL_ID": 127,
+        "FEMALE": true,
+        "FUR_ID": 16,
+        "MALE": true,
+        "PERCENT": 0.1,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 127,
+        "FEMALE": true,
+        "FUR_ID": 3,
+        "MALE": true,
+        "PERCENT": 0.1,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 127,
+        "FEMALE": true,
+        "FUR_ID": 2,
+        "MALE": true,
+        "PERCENT": 0.1,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 127,
+        "FEMALE": true,
+        "FUR_ID": 103,
+        "MALE": true,
+        "PERCENT": 0.05,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 127,
+        "FEMALE": true,
+        "FUR_ID": 1,
+        "MALE": true,
+        "PERCENT": 0.05,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 128,
+        "FEMALE": true,
+        "FUR_ID": 132,
+        "MALE": true,
+        "PERCENT": 33.2,
+        "RARITY": 0
+    },
+    {
+        "ANIMAL_ID": 128,
+        "FEMALE": true,
+        "FUR_ID": 26,
+        "MALE": true,
+        "PERCENT": 33.2,
+        "RARITY": 0
+    },
+    {
+        "ANIMAL_ID": 128,
+        "FEMALE": true,
+        "FUR_ID": 15,
+        "MALE": true,
+        "PERCENT": 33.2,
+        "RARITY": 0
+    },
+    {
+        "ANIMAL_ID": 128,
+        "FEMALE": true,
+        "FUR_ID": 3,
+        "MALE": true,
+        "PERCENT": 0.2,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 128,
+        "FEMALE": true,
+        "FUR_ID": 16,
+        "MALE": true,
+        "PERCENT": 0.1,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 128,
+        "FEMALE": true,
+        "FUR_ID": 2,
+        "MALE": true,
+        "PERCENT": 0.05,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 128,
+        "FEMALE": true,
+        "FUR_ID": 1,
+        "MALE": true,
+        "PERCENT": 0.05,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 128,
+        "FEMALE": true,
+        "FUR_ID": 133,
+        "MALE": true,
+        "PERCENT": 0.0,
+        "RARITY": 3
+    },
+    {
+        "ANIMAL_ID": 128,
+        "FEMALE": false,
+        "FUR_ID": 1000,
+        "MALE": true,
+        "PERCENT": 0.0,
+        "RARITY": 4
+    },
+    {
+        "ANIMAL_ID": 129,
+        "FEMALE": true,
+        "FUR_ID": 127,
+        "MALE": true,
+        "PERCENT": 39.87190035789153,
+        "RARITY": 0
+    },
+    {
+        "ANIMAL_ID": 129,
+        "FEMALE": true,
+        "FUR_ID": 126,
+        "MALE": true,
+        "PERCENT": 39.87190035789153,
+        "RARITY": 0
+    },
+    {
+        "ANIMAL_ID": 129,
+        "FEMALE": true,
+        "FUR_ID": 129,
+        "MALE": true,
+        "PERCENT": 6.672004745296441,
+        "RARITY": 1
+    },
+    {
+        "ANIMAL_ID": 129,
+        "FEMALE": true,
+        "FUR_ID": 20,
+        "MALE": true,
+        "PERCENT": 6.672004745296441,
+        "RARITY": 1
+    },
+    {
+        "ANIMAL_ID": 129,
+        "FEMALE": true,
+        "FUR_ID": 2,
+        "MALE": true,
+        "PERCENT": 0.10675207592474306,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 129,
+        "FEMALE": true,
+        "FUR_ID": 1,
+        "MALE": true,
+        "PERCENT": 0.05337603796237153,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 129,
+        "FEMALE": false,
+        "FUR_ID": 128,
+        "MALE": true,
+        "PERCENT": 6.670224119530416,
+        "RARITY": 1
+    },
+    {
+        "ANIMAL_ID": 129,
+        "FEMALE": false,
+        "FUR_ID": 130,
+        "MALE": true,
+        "PERCENT": 0.10672358591248667,
+        "RARITY": 2
+    },
+    {
+        "ANIMAL_ID": 129,
+        "FEMALE": true,
+        "FUR_ID": 121,
+        "MALE": false,
+        "PERCENT": 6.673785371062467,
+        "RARITY": 1
+    },
+    {
+        "ANIMAL_ID": 129,
+        "FEMALE": true,
+        "FUR_ID": 131,
+        "MALE": false,
+        "PERCENT": 0.05339028296849973,
         "RARITY": 2
     }
 ]

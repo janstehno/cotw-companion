@@ -130,6 +130,9 @@ flutter:
     - assets/graphics/maps/intisuyuhuntingreserve/1/
     - assets/graphics/maps/intisuyuhuntingreserve/2/
     - assets/graphics/maps/intisuyuhuntingreserve/3/
+    - assets/graphics/maps/goodnightranch/1/
+    - assets/graphics/maps/goodnightranch/2/
+    - assets/graphics/maps/goodnightranch/3/
   fonts:
     - family: Normal
       fonts:

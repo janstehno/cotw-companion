@@ -121,6 +121,10 @@ class $AssetsGraphicsAnatomyGen {
   AssetGenImage get americanAlligator =>
       const AssetGenImage('assets/graphics/anatomy/american_alligator.webp');
 
+  /// File path: assets/graphics/anatomy/ankole_watusi.webp
+  AssetGenImage get ankoleWatusi =>
+      const AssetGenImage('assets/graphics/anatomy/ankole_watusi.webp');
+
   /// File path: assets/graphics/anatomy/axis_deer.webp
   AssetGenImage get axisDeer =>
       const AssetGenImage('assets/graphics/anatomy/axis_deer.webp');
@@ -317,6 +321,10 @@ class $AssetsGraphicsAnatomyGen {
   AssetGenImage get ocelot =>
       const AssetGenImage('assets/graphics/anatomy/ocelot.webp');
 
+  /// File path: assets/graphics/anatomy/pere_davids_deer.webp
+  AssetGenImage get pereDavidsDeer =>
+      const AssetGenImage('assets/graphics/anatomy/pere_davids_deer.webp');
+
   /// File path: assets/graphics/anatomy/plains_bison.webp
   AssetGenImage get plainsBison =>
       const AssetGenImage('assets/graphics/anatomy/plains_bison.webp');
@@ -368,6 +376,10 @@ class $AssetsGraphicsAnatomyGen {
   /// File path: assets/graphics/anatomy/sambar.webp
   AssetGenImage get sambar =>
       const AssetGenImage('assets/graphics/anatomy/sambar.webp');
+
+  /// File path: assets/graphics/anatomy/scimitar_horned_oryx.webp
+  AssetGenImage get scimitarHornedOryx =>
+      const AssetGenImage('assets/graphics/anatomy/scimitar_horned_oryx.webp');
 
   /// File path: assets/graphics/anatomy/siberian_musk_deer.webp
   AssetGenImage get siberianMuskDeer =>
@@ -433,6 +445,10 @@ class $AssetsGraphicsAnatomyGen {
   AssetGenImage get wildBoar =>
       const AssetGenImage('assets/graphics/anatomy/wild_boar.webp');
 
+  /// File path: assets/graphics/anatomy/wild_hog.webp
+  AssetGenImage get wildHog =>
+      const AssetGenImage('assets/graphics/anatomy/wild_hog.webp');
+
   /// File path: assets/graphics/anatomy/wild_yak.webp
   AssetGenImage get wildYak =>
       const AssetGenImage('assets/graphics/anatomy/wild_yak.webp');
@@ -444,6 +460,7 @@ class $AssetsGraphicsAnatomyGen {
   /// List of all assets
   List<AssetGenImage> get values => [
         americanAlligator,
+        ankoleWatusi,
         axisDeer,
         banteng,
         barasingha,
@@ -493,6 +510,7 @@ class $AssetsGraphicsAnatomyGen {
         northAmericanBeaver,
         northernRedMuntjac,
         ocelot,
+        pereDavidsDeer,
         plainsBison,
         pronghorn,
         puma,
@@ -506,6 +524,7 @@ class $AssetsGraphicsAnatomyGen {
         rooseveltElk,
         saltwaterCrocodile,
         sambar,
+        scimitarHornedOryx,
         siberianMuskDeer,
         sideStripedJackal,
         sikaDeer,
@@ -522,6 +541,7 @@ class $AssetsGraphicsAnatomyGen {
         waterBuffalo,
         whitetailDeer,
         wildBoar,
+        wildHog,
         wildYak,
         woodBison
       ];
@@ -536,6 +556,9 @@ class $AssetsGraphicsAnimalsGen {
 
   /// File path: assets/graphics/animals/americanmink.svg
   String get americanmink => 'assets/graphics/animals/americanmink.svg';
+
+  /// File path: assets/graphics/animals/ankolewatusi.svg
+  String get ankolewatusi => 'assets/graphics/animals/ankolewatusi.svg';
 
   /// File path: assets/graphics/animals/antelopejackrabbit.svg
   String get antelopejackrabbit =>
@@ -762,6 +785,9 @@ class $AssetsGraphicsAnimalsGen {
   /// File path: assets/graphics/animals/ocelot.svg
   String get ocelot => 'assets/graphics/animals/ocelot.svg';
 
+  /// File path: assets/graphics/animals/peredavidsdeer.svg
+  String get peredavidsdeer => 'assets/graphics/animals/peredavidsdeer.svg';
+
   /// File path: assets/graphics/animals/plainsbison.svg
   String get plainsbison => 'assets/graphics/animals/plainsbison.svg';
 
@@ -805,6 +831,10 @@ class $AssetsGraphicsAnimalsGen {
 
   /// File path: assets/graphics/animals/sambar.svg
   String get sambar => 'assets/graphics/animals/sambar.svg';
+
+  /// File path: assets/graphics/animals/scimitarhornedoryx.svg
+  String get scimitarhornedoryx =>
+      'assets/graphics/animals/scimitarhornedoryx.svg';
 
   /// File path: assets/graphics/animals/scrubhare.svg
   String get scrubhare => 'assets/graphics/animals/scrubhare.svg';
@@ -909,6 +939,7 @@ class $AssetsGraphicsAnimalsGen {
   List<String> get values => [
         americanalligator,
         americanmink,
+        ankolewatusi,
         antelopejackrabbit,
         axisdeer,
         banteng,
@@ -982,6 +1013,7 @@ class $AssetsGraphicsAnimalsGen {
         northernpintail,
         northernredmuntjac,
         ocelot,
+        peredavidsdeer,
         plainsbison,
         pronghorn,
         puma,
@@ -996,6 +1028,7 @@ class $AssetsGraphicsAnimalsGen {
         rondaibex,
         saltwatercrocodile,
         sambar,
+        scimitarhornedoryx,
         scrubhare,
         siberianmuskdeer,
         sidestripedjackal,
@@ -1177,6 +1210,10 @@ class $AssetsGraphicsHeadsGen {
   /// File path: assets/graphics/heads/americanmink.webp
   AssetGenImage get americanmink =>
       const AssetGenImage('assets/graphics/heads/americanmink.webp');
+
+  /// File path: assets/graphics/heads/ankolewatusi.webp
+  AssetGenImage get ankolewatusi =>
+      const AssetGenImage('assets/graphics/heads/ankolewatusi.webp');
 
   /// File path: assets/graphics/heads/antelopejackrabbit.webp
   AssetGenImage get antelopejackrabbit =>
@@ -1470,6 +1507,10 @@ class $AssetsGraphicsHeadsGen {
   AssetGenImage get ocelot =>
       const AssetGenImage('assets/graphics/heads/ocelot.webp');
 
+  /// File path: assets/graphics/heads/peredavidsdeer.webp
+  AssetGenImage get peredavidsdeer =>
+      const AssetGenImage('assets/graphics/heads/peredavidsdeer.webp');
+
   /// File path: assets/graphics/heads/plainsbison.webp
   AssetGenImage get plainsbison =>
       const AssetGenImage('assets/graphics/heads/plainsbison.webp');
@@ -1533,6 +1574,10 @@ class $AssetsGraphicsHeadsGen {
   /// File path: assets/graphics/heads/sambar.webp
   AssetGenImage get sambar =>
       const AssetGenImage('assets/graphics/heads/sambar.webp');
+
+  /// File path: assets/graphics/heads/scimitarhornedoryx.webp
+  AssetGenImage get scimitarhornedoryx =>
+      const AssetGenImage('assets/graphics/heads/scimitarhornedoryx.webp');
 
   /// File path: assets/graphics/heads/scrubhare.webp
   AssetGenImage get scrubhare =>
@@ -1634,6 +1679,10 @@ class $AssetsGraphicsHeadsGen {
   AssetGenImage get wildboar =>
       const AssetGenImage('assets/graphics/heads/wildboar.webp');
 
+  /// File path: assets/graphics/heads/wildhog.webp
+  AssetGenImage get wildhog =>
+      const AssetGenImage('assets/graphics/heads/wildhog.webp');
+
   /// File path: assets/graphics/heads/wildyak.webp
   AssetGenImage get wildyak =>
       const AssetGenImage('assets/graphics/heads/wildyak.webp');
@@ -1658,6 +1707,7 @@ class $AssetsGraphicsHeadsGen {
   List<AssetGenImage> get values => [
         americanalligator,
         americanmink,
+        ankolewatusi,
         antelopejackrabbit,
         axisdeer,
         banteng,
@@ -1731,6 +1781,7 @@ class $AssetsGraphicsHeadsGen {
         northernpintail,
         northernredmuntjac,
         ocelot,
+        peredavidsdeer,
         plainsbison,
         pronghorn,
         puma,
@@ -1747,6 +1798,7 @@ class $AssetsGraphicsHeadsGen {
         rooseveltelk,
         saltwatercrocodile,
         sambar,
+        scimitarhornedoryx,
         scrubhare,
         siberianmuskdeer,
         sidestripedjackal,
@@ -1772,6 +1824,7 @@ class $AssetsGraphicsHeadsGen {
         whitetaildeer,
         whitetailedjackrabbit,
         wildboar,
+        wildhog,
         wildyak,
         willowptarmigan,
         woodbison,
@@ -2536,6 +2589,9 @@ class $AssetsGraphicsReservesGen {
   String get emeraldcoastaustralia =>
       'assets/graphics/reserves/emeraldcoastaustralia.svg';
 
+  /// File path: assets/graphics/reserves/goodnightranch.svg
+  String get goodnightranch => 'assets/graphics/reserves/goodnightranch.svg';
+
   /// File path: assets/graphics/reserves/hirschfeldenhuntingreserve.svg
   String get hirschfeldenhuntingreserve =>
       'assets/graphics/reserves/hirschfeldenhuntingreserve.svg';
@@ -2600,6 +2656,7 @@ class $AssetsGraphicsReservesGen {
         askiyridgehuntingpreserve,
         cuatrocolinasgamereserve,
         emeraldcoastaustralia,
+        goodnightranch,
         hirschfeldenhuntingreserve,
         intisuyuhuntingreserve,
         laytonlakedistrict,
@@ -2957,6 +3014,9 @@ class $AssetsRawMapsGen {
   String get emeraldcoastaustralia =>
       'assets/raw/maps/emeraldcoastaustralia.json';
 
+  /// File path: assets/raw/maps/goodnightranch.json
+  String get goodnightranch => 'assets/raw/maps/goodnightranch.json';
+
   /// File path: assets/raw/maps/hirschfeldenhuntingreserve.json
   String get hirschfeldenhuntingreserve =>
       'assets/raw/maps/hirschfeldenhuntingreserve.json';
@@ -3018,6 +3078,7 @@ class $AssetsRawMapsGen {
         askiyridgehuntingpreserve,
         cuatrocolinasgamereserve,
         emeraldcoastaustralia,
+        goodnightranch,
         hirschfeldenhuntingreserve,
         intisuyuhuntingreserve,
         laytonlakedistrict,

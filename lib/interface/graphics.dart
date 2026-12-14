@@ -134,6 +134,10 @@ class Graphics {
     "ANIMAL:WOOD_BISON": Assets.graphics.animals.woodbison,
     "ANIMAL:WOOD_DUCK": Assets.graphics.animals.woodduck,
     "ANIMAL:WOOLLY_HARE": Assets.graphics.animals.woollyhare,
+    "ANIMAL:WILD_HOG": Assets.graphics.animals.wildhog,
+    "ANIMAL:PERE_DAVIDS_DEER": Assets.graphics.animals.peredavidsdeer,
+    "ANIMAL:SCIMITAR_HORNED_ORYX": Assets.graphics.animals.scimitarhornedoryx,
+    "ANIMAL:ANKOLE_WATUSI": Assets.graphics.animals.ankolewatusi,
   };
 
   static final Map<String, String> _heads = {
@@ -262,6 +266,10 @@ class Graphics {
     "ANIMAL:WOOD_BISON": Assets.graphics.heads.woodbison.path,
     "ANIMAL:WOOD_DUCK": Assets.graphics.heads.woodduck.path,
     "ANIMAL:WOOLLY_HARE": Assets.graphics.heads.woollyhare.path,
+    "ANIMAL:WILD_HOG": Assets.graphics.heads.wildhog.path,
+    "ANIMAL:PERE_DAVIDS_DEER": Assets.graphics.heads.peredavidsdeer.path,
+    "ANIMAL:SCIMITAR_HORNED_ORYX": Assets.graphics.heads.scimitarhornedoryx.path,
+    "ANIMAL:ANKOLE_WATUSI": Assets.graphics.heads.ankolewatusi.path,
   };
 
   static final Map<String, String> _anatomy = {
@@ -347,6 +355,10 @@ class Graphics {
     "ANIMAL:WILD_YAK": Assets.graphics.anatomy.wildYak.path,
     "ANIMAL:WOODLAND_CARIBOU": Assets.graphics.anatomy.caribou.path,
     "ANIMAL:WOOD_BISON": Assets.graphics.anatomy.woodBison.path,
+    "ANIMAL:WILD_HOG": Assets.graphics.anatomy.wildHog.path,
+    "ANIMAL:PERE_DAVIDS_DEER": Assets.graphics.anatomy.pereDavidsDeer.path,
+    "ANIMAL:SCIMITAR_HORNED_ORYX": Assets.graphics.anatomy.scimitarHornedOryx.path,
+    "ANIMAL:ANKOLE_WATUSI": Assets.graphics.anatomy.ankoleWatusi.path,
   };
 
   static final Map<String, String> _reserves = {
@@ -369,6 +381,7 @@ class Graphics {
     "RESERVE:TORR_NAN_SITHEAN_HUNTING_ESTATE": Assets.graphics.reserves.torrnansitheanhuntingestate,
     "RESERVE:VURHONGA_SAVANNA_RESERVE": Assets.graphics.reserves.vurhongasavannareserve,
     "RESERVE:YUKON_VALLEY": Assets.graphics.reserves.yukonvalley,
+    "RESERVE:GOODNIGHT_RANCH": Assets.graphics.reserves.goodnightranch,
   };
 
   static final Map<String, String> _weapons = {
